@@ -1,0 +1,36 @@
+{
+  "name": "cleanarch-broker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compose:up": "docker compose -f docker/docker-compose.yaml up -d",
+    "compose:down": "docker compose -f docker/docker-compose.yaml down -v"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/p0rto/cleanarch-broker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/p0rto/cleanarch-broker/issues"
+  },
+  "homepage": "https://github.com/p0rto/cleanarch-broker#readme",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "axios": "^1.10.0",
+    "express": "^5.1.0",
+    "pg-promise": "^11.15.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.0.4",
+    "nodemon": "^3.1.10",
+    "ts-jest": "^29.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "5.8.3"
+  }
+}
